@@ -1,0 +1,32 @@
+name: 回归测试
+
+# 只跑「不需要 CAD」的测试：
+#   tests/static_check.py          LISP 编码、括号、命令前缀、模块清单；脚本编码
+#   tests/lifecycle_regression.py  更新器的控制流（不联网）
+#   tests/package_test.ps1         完整包的打包与发布白名单
+# 需要中望机械 CAD 2026 的 tests/cad_smoke.ps1 只能在装了 CAD 的电脑上手跑。
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+
+      - name: 静态检查
+        run: python tests/static_check.py
+
+      - name: 生命周期回归（更新器控制流）
+        run: python tests/lifecycle_regression.py
+
+      - name: 打包自检（New-KitZip 与发布白名单）
+        run: pwsh -NoProfile -File tests/package_test.ps1 -Repo . -Scratch "${{ runner.temp }}"

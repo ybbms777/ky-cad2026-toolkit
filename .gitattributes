@@ -1,0 +1,6 @@
+# 本包内文件必须保持字节原样：
+#   - .lsp 和 .ps1 是 UTF-8 BOM（PowerShell 5.1 和中望机械 CAD 2026 依赖它识别中文）
+#   - .cmd 是 GBK + CRLF
+#   - .shx / .ttf 是二进制
+# 因此禁用 git 的换行符自动转换。
+* -text
