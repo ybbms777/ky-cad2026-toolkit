@@ -1,6 +1,6 @@
 {
     "version":  "2.0.0",
-    "date":  "2026-11-28 01:19",
+    "date":  "2026-11-28 01:30",
     "fontVersion":  "2026.09.18",
     "fontsHash":  "838c965b1ba081049571b8cdd844a3f2365506caffdf770859cd2dcdc608625c-23",
     "notes":  [
@@ -24,7 +24,7 @@
                   "modules/proccalc.lsp":  "4cd99726a247545c1874be786bb80f6f034e05b6c20c4ca8d8f617910ab4d600",
                   "modules/symbols.lsp":  "905dbbca6d1749592282c3db6d78d78985b4160a62cbc92c3b3072985f343fdc",
                   "modules/tkblock.lsp":  "6eb08a60927548464c06b7225fb207e56fad4785fb6e2131493e4e325a428aaf",
-                  "README.md":  "ccbefdba3db44ce296f72d29ae0a57d855dbcfa23cd92b9e5eb6e006619f8f7b",
+                  "README.md":  "ebeae3799ad1c1c6450be6352826cf8e635e45ce24a0abd24e4e39735f5e1455",
                   "update.ps1":  "5fb309952962f589363bbec23ae98c23b5ee50e622815c88df5ab9e93463adb6",
                   "一键安装.cmd":  "24caad0935c9bef91368bbbf90f157955c79d2a40f8438a23588b28cece16a27",
                   "使用说明.md":  "281efb4d54fe1378afb2202aa2602d03bbda4e2a7e1123ca095da30fd5049eea",
